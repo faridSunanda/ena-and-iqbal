@@ -1,0 +1,294 @@
+/* ============================================
+   Demo Art Korea - Wedding Invitation Styles
+   ============================================ */
+
+/* --- WordPress Emoji --- */
+img.wp-smiley, img.emoji {
+    display: inline !important;
+    border: none !important;
+    box-shadow: none !important;
+    height: 1em !important;
+    width: 1em !important;
+    margin: 0 0.07em !important;
+    vertical-align: -0.1em !important;
+    background: none !important;
+    padding: 0 !important;
+}
+
+/* --- Comment/Ucapan Styles --- */
+.cui-comment-text img {
+    max-width: 100% !important;
+}
+
+.cui-wrapper {
+    font-size: 14px;
+}
+
+.cui-post-author {
+    color: white !important;
+    background: #777 !important;
+}
+
+.cui-wrapper ul.cui-container-comments li.cui-item-comment .cui-comment-avatar img {
+    max-width: 28px;
+    max-height: 28px;
+}
+
+.cui-wrapper ul.cui-container-comments li.cui-item-comment .cui-comment-content {
+    margin-left: 38px;
+}
+
+.cui-wrapper ul.cui-container-comments li.cui-item-comment ul .cui-comment-avatar img {
+    max-width: 24px;
+    max-height: 24px;
+}
+
+.cui-wrapper ul.cui-container-comments li.cui-item-comment ul ul .cui-comment-avatar img {
+    max-width: 21px;
+    max-height: 21px;
+}
+
+.cui_comment_count_card.cui_card-tidak_hadir {
+    background-color: #d90a11;
+}
+
+.cui_comment_count_card.cui_card-hadir {
+    background-color: #3D9A62;
+}
+
+.cui_comment_count_card.cui_card-masih_ragu {
+    background-color: #d7a916;
+}
+
+.cui-wrapper .cui-holder {
+    display: block !important;
+}
+
+/* --- Guest Info --- */
+.info_tamu {
+    font-family: "Lora";
+    font-size: 15px;
+    margin-top: 0px;
+    color: #000000;
+    font-weight: 600;
+    padding-bottom: 1px;
+    border-radius: 1px;
+    text-align: center;
+}
+
+/* --- Lazyload --- */
+.lazyload {
+    background-image: none !important;
+}
+
+.lazyload:before {
+    background-image: none !important;
+}
+
+/* --- Auto-sizing images --- */
+img:is([sizes="auto" i], [sizes^="auto," i]) {
+    contain-intrinsic-size: 3000px 1500px;
+}
+
+/* --- Elementor Lazy Loading Optimization --- */
+.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+    background-image: none !important;
+}
+
+@media screen and (max-height: 1024px) {
+    .e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+    .e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+        background-image: none !important;
+    }
+}
+
+@media screen and (max-height: 640px) {
+    .e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+    .e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+        background-image: none !important;
+    }
+}
+
+/* --- Gift Toggle --- */
+.btngift {
+    cursor: pointer;
+}
+
+.showgift {
+    display: none;
+    overflow: hidden;
+}
+
+.btngift_close {
+    display: none;
+}
+
+.elementor-editor-active .showgift,
+.btngift_close {
+    display: block;
+}
+
+/* --- Copy Button --- */
+.spancontent {
+    padding-bottom: 20px;
+}
+
+.copy-content {
+    color: #6EC1E4;
+    text-align: center;
+}
+
+.head-title {
+    color: #6EC1E4;
+    text-align: center;
+}
+
+/* --- Reveal Animation --- */
+.reveal {
+    position: relative;
+    transform: translateY(6rem) scale(0.93);
+    opacity: 0;
+    transition: 1s all ease;
+}
+
+.reveal.active {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.revealin {
+    position: relative;
+    transform: translateZ(6rem) scale(0.93);
+    opacity: 0;
+    transition: 2s all ease;
+}
+
+.revealin.active {
+    transform: translatez(0);
+    opacity: 1;
+}
+
+/* --- Body & HTML --- */
+body {
+    overflow-x: hidden !important;
+}
+
+html {
+    scroll-behavior: auto !important;
+}
+
+/* --- Desktop Layout --- */
+#desk_cov {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: calc(100% - 500px);
+    height: 100vh;
+    overflow: hidden;
+}
+
+#isi {
+    margin-left: calc(100% - 500px);
+    width: 500px;
+}
+
+.ajaibbfixed .elementor-background-overlay {
+    position: fixed !important;
+    top: 0 !important;
+    left: calc(100% - 500px) !important;
+    width: 500px !important;
+    pointer-events: none;
+}
+
+.ajaibbfixedC .elementor-background-overlay,
+.ajaibbfixedC::before {
+    position: fixed !important;
+    top: 0 !important;
+    left: calc(100% - 500px) !important;
+    width: 500px !important;
+    pointer-events: none;
+}
+
+@media (max-width: 500px) {
+    #desk_cov {
+        display: none;
+    }
+}
+
+@media (max-width: 900px) and (min-width: 768px) {
+    #desk_cov {
+        width: 50%;
+    }
+
+    #isi {
+        margin-left: 50%;
+        width: 50%;
+    }
+
+    .ajaibbfixed .elementor-background-overlay {
+        left: 50% !important;
+        width: 50% !important;
+    }
+
+    .ajaibbfixedC .elementor-background-overlay,
+    .ajaibbfixedC::before {
+        left: 50% !important;
+        width: 50% !important;
+    }
+}
+
+@media (max-width: 768px) {
+    #desk_cov {
+        display: none;
+    }
+
+    #isi {
+        margin-left: auto;
+        margin-right: auto;
+        width: 100%;
+    }
+
+    .ajaibbfixed .elementor-background-overlay {
+        left: 0 !important;
+        width: 100% !important;
+    }
+
+    .ajaibbfixedC .elementor-background-overlay,
+    .ajaibbfixedC::before {
+        left: 0 !important;
+        width: 100% !important;
+    }
+}
+
+/* --- Scrollbar (Desktop) --- */
+@media (min-width: 990px) {
+    ::-webkit-scrollbar {
+        width: 10px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background-color: transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background-color: #d6dee1;
+        border-radius: 20px;
+        border: 2px solid transparent;
+        background-clip: content-box;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+        background-color: #a8bbbf;
+    }
+}
+
+/* --- Amplop / Cover --- */
+#eltemplate-amplop {
+    display: none;
+}
+
+#eltemplate-btnCover,
+#eltemplate-btnAmplop {
+    cursor: pointer;
+}
